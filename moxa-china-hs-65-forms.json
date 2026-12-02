@@ -1,0 +1,1450 @@
+{
+  "title": "Moxa China HS Reference: 65 Product Forms",
+  "schema_version": 2,
+  "language": "en",
+  "source_accessed": "2026-12-02",
+  "source_url": "https://moxasourcing.com/moxa-export-guide/",
+  "calculator_url": "https://moxasourcing.com/landed-cost-calculator/",
+  "record_count": 65,
+  "classification_scope": "Research candidates only. Confirm the exact goods, China export declaration, and destination import schedule separately.",
+  "records": [
+    {
+      "form_id": "A1",
+      "category_id": "A",
+      "category": "Raw Plant Material",
+      "product_form": "Dried mugwort leaf (Artemisia argyi)",
+      "hs6_candidates": [
+        "1211.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1211903999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B / Q",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Confirm botanical species, drying and processing, intended use, and destination plant-health requirements.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "A2",
+      "category_id": "A",
+      "category": "Raw Plant Material",
+      "product_form": "Mugwort for insecticidal / fungicidal use",
+      "hs6_candidates": [
+        "1211.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1211909999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Verify the actual insecticidal or fungicidal claim and its effect on pesticide controls at both ends.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "A3",
+      "category_id": "A",
+      "category": "Raw Plant Material",
+      "product_form": "Moxa floss / moxa wool (bulk)",
+      "hs6_candidates": [
+        "1211.90",
+        "1404.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1211903999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B / Q (or None depending on heading)",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "Distinguish loose additive-free fibre from a finished roll, medicated pack or dressing. The guide's unpaired dressing-code entry is excluded here.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "A4",
+      "category_id": "A",
+      "category": "Raw Plant Material",
+      "product_form": "Mugwort powder",
+      "hs6_candidates": [
+        "1211.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1211903999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B / Q",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Document species, plant part, degree of milling and intended use. Check whether processing changes plant-health requirements.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "B1",
+      "category_id": "B",
+      "category": "Moxa Consumables",
+      "product_form": "Pure moxa stick / moxa roll",
+      "hs6_candidates": [
+        "1404.90",
+        "3004.90",
+        "1211.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1404909090",
+        "3004905990",
+        "1211903999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B / Q",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "Describe the rolled form, ingredients, additives and retail presentation. Review drug headings only when supported by the actual product.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "B2",
+      "category_id": "B",
+      "category": "Moxa Consumables",
+      "product_form": "Medicated moxa stick",
+      "hs6_candidates": [
+        "3004.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3004905990"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "Q",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Verify active ingredients, dosage or presentation, and the destination rules that apply to its claims.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "B3",
+      "category_id": "B",
+      "category": "Moxa Consumables",
+      "product_form": "Moxa cone",
+      "hs6_candidates": [
+        "1404.90",
+        "3005.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1404909090",
+        "3005909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B (or None depending on heading)",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "Distinguish unmounted cones from adhesive-backed or medically presented products. Document the base and what is sold together.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "B4",
+      "category_id": "B",
+      "category": "Moxa Consumables",
+      "product_form": "Smokeless / carbonized moxa stick",
+      "hs6_candidates": [
+        "1404.90",
+        "3307.41"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1404909090",
+        "3307410000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B (or None depending on heading)",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "Confirm carbonization, binders, final shape and whether the goods are presented as incense.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "B5",
+      "category_id": "B",
+      "category": "Moxa Consumables",
+      "product_form": "Moxibustion patch with base",
+      "hs6_candidates": [
+        "1404.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1404909090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Describe the cone or fill, adhesive and supporting base. Keep a copy of the retail label.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "C1",
+      "category_id": "C",
+      "category": "Extracts & Essential Oils",
+      "product_form": "Mugwort / Artemisia essential oil",
+      "hs6_candidates": [
+        "3301.29"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3301299999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "M / N / R",
+      "verification_note": "Verify the extraction method, composition and any flammable-liquid transport classification using the actual safety data sheet.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "C2",
+      "category_id": "C",
+      "category": "Extracts & Essential Oils",
+      "product_form": "Mugwort hydrosol / floral water",
+      "hs6_candidates": [
+        "3301.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3301909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "N",
+      "verification_note": "Verify whether this is pure hydrosol or formulated skincare. The finished-cosmetic reference belongs in a separate product assessment.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "C3",
+      "category_id": "C",
+      "category": "Extracts & Essential Oils",
+      "product_form": "Mugwort extract / concrete / extract powder",
+      "hs6_candidates": [
+        "1302.19"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1302199099"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "M / N / P / Q / R / S",
+      "verification_note": "Check extraction method, carrier or solvent, concentration, and the intended food, cosmetic or other use.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "D1",
+      "category_id": "D",
+      "category": "Personal Care & Cosmetics",
+      "product_form": "Mugwort soap (bar)",
+      "hs6_candidates": [
+        "3401.11"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3401110000",
+        "3401110090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "M / N",
+      "verification_note": "Check true-soap versus other cleanser composition and the destination rules based on intended use and labeling.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "D2",
+      "category_id": "D",
+      "category": "Personal Care & Cosmetics",
+      "product_form": "Mugwort body wash / cleanser",
+      "hs6_candidates": [
+        "3401.30"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3401300000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "M / N",
+      "verification_note": "Document ingredients and rinse-off use. Verify the destination notification or labeling rules if the product is regulated as a cosmetic.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "D3",
+      "category_id": "D",
+      "category": "Personal Care & Cosmetics",
+      "product_form": "Mugwort shampoo",
+      "hs6_candidates": [
+        "3305.10"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3305100000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "M / N",
+      "verification_note": "Confirm formulation, intended cosmetic use and label claims with the destination rules.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "D4",
+      "category_id": "D",
+      "category": "Personal Care & Cosmetics",
+      "product_form": "Mugwort body oil / massage oil / balm / cream",
+      "hs6_candidates": [
+        "3304.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3304990011",
+        "3304990012",
+        "3304990013",
+        "3304990099"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "M / N",
+      "verification_note": "Identify the finished product form, skin application, complete ingredient list and treatment claims, if any.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "D5",
+      "category_id": "D",
+      "category": "Personal Care & Cosmetics",
+      "product_form": "Mugwort toothpaste",
+      "hs6_candidates": [
+        "3306.10"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3306101090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "M / N",
+      "verification_note": "Check fluoride content, composition, and claims under the destination rules for dentifrices.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E1",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Mugwort heat patch / disposable warmer",
+      "hs6_candidates": [
+        "3824.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3824999990",
+        "3824999999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Confirm whether heat comes from an air-activated iron mixture. Compare applicable competing headings using the complete package and claims.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E2",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Steam eye mask (with mugwort)",
+      "hs6_candidates": [
+        "3824.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3824999999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Document the heater, botanical additive, construction and actual operating conditions. Check carrier acceptance using shipment-specific data.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E3",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Mugwort foot soak bag",
+      "hs6_candidates": [
+        "1211.90",
+        "3307.90",
+        "3824.99",
+        "2106.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1211903999",
+        "3307900000",
+        "3824999999",
+        "2106909090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "Depends on final 10-digit HS",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Distinguish single-ingredient dried leaf, bath preparations and edible products. Verify ingredients and labeling.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E4",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Mugwort belt / knee pad",
+      "hs6_candidates": [
+        "6307.90",
+        "3824.99",
+        "3005.90",
+        "9019.10"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "6307900090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; check raw botanical or regulated goods",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Identify the textile article and whether a separate chemical or electric heater is included. Do not assume the textile code covers the heater.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F1",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Bamboo moxa box",
+      "hs6_candidates": [
+        "4421.91"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "4421919090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Confirm bamboo construction and separate review of any regulated solid-wood packaging.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F2",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Metal moxibustion device / jar",
+      "hs6_candidates": [
+        "7326.90",
+        "6911.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "7326909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "69119000"
+      ],
+      "china_guide_supervision_hint": "By material (wood/bamboo: A/B, P/Q)",
+      "china_guide_quarantine_hint": "By material (wood/bamboo: A/B, P/Q)",
+      "verification_note": "Identify the actual metal or ceramic body, plus any bundled consumables. The ceramic reference is only eight digits.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F3",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Plastic moxa applicator",
+      "hs6_candidates": [
+        "3926.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3926909090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Document the plastic body, function and whether the device is shipped with separate consumables.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F4",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Electronic moxibustion instrument / smoke purifier",
+      "hs6_candidates": [
+        "9019.10",
+        "8543.70",
+        "8421.39",
+        "7326.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "9019101000",
+        "8543709990"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "90191090",
+        "84213920"
+      ],
+      "china_guide_supervision_hint": "Depends on final 10-digit HS",
+      "china_guide_quarantine_hint": "Depends on final 10-digit HS",
+      "verification_note": "Identify what the device actually does and whether it includes heating, filtration or other electrical functions. Check destination electrical requirements separately.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F5",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Moxa extinguisher tube / bamboo accessories",
+      "hs6_candidates": [],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "By material (wood/bamboo: A/B, P/Q)",
+      "china_guide_quarantine_hint": "By material (wood/bamboo: A/B, P/Q)",
+      "verification_note": "Select the relevant material and function first. The guide lists material-dependent examples without corresponding HS six-digit entries for this form.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": [
+        "7326909000",
+        "4421919090",
+        "3926909090"
+      ]
+    },
+    {
+      "form_id": "G1",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Mugwort pillow / quilt / cushion",
+      "hs6_candidates": [
+        "9404.29",
+        "9404.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "9404290000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "9404.90"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Document the exact article and fill. Check plant-fill biosecurity rules for the actual destination.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G2",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Mugwort sachet / potpourri bag",
+      "hs6_candidates": [
+        "6307.90",
+        "1211.90",
+        "3307.49"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "6307900090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Distinguish a finished scented product, a textile article and loose botanical material. Label purpose matters.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G3",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Mugwort mosquito coil / incense stick",
+      "hs6_candidates": [
+        "3808.91",
+        "3307.41"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3808911100",
+        "3307410000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "S (or None depending on heading)",
+      "china_guide_quarantine_hint": "Depends on final 10-digit HS",
+      "verification_note": "Distinguish scent-only products from insect-control products. Verify what the retail package actually claims.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "H1",
+      "category_id": "H",
+      "category": "Food, Tea & Beverages",
+      "product_form": "Single-herb mugwort tea",
+      "hs6_candidates": [
+        "1211.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1211903999",
+        "1211909999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B / Q",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Confirm botanical species, edible status in the destination, and whether phytosanitary certification applies.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "H2",
+      "category_id": "H",
+      "category": "Food, Tea & Beverages",
+      "product_form": "Blended herbal tea with mugwort",
+      "hs6_candidates": [
+        "2106.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "2106909090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "P / R / S",
+      "verification_note": "Verify every botanical ingredient, ratios, food labeling, and applicable destination food controls.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "H3",
+      "category_id": "H",
+      "category": "Food, Tea & Beverages",
+      "product_form": "Edible mugwort powder",
+      "hs6_candidates": [
+        "1211.90"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [
+        "1106",
+        "2106"
+      ],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "Depends on final 10-digit HS",
+      "china_guide_quarantine_hint": "Depends on final 10-digit HS",
+      "verification_note": "Document species, physical form and any added ingredients. Check permitted food uses and applicable testing requirements.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "H4",
+      "category_id": "H",
+      "category": "Food, Tea & Beverages",
+      "product_form": "Mugwort rice cake / qingtuan",
+      "hs6_candidates": [
+        "1902.20",
+        "1901.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "1902200000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "R / S",
+      "verification_note": "Document recipe, processing, filling, storage and labeling. Verify the specific food classification and market requirements.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "H5",
+      "category_id": "H",
+      "category": "Food, Tea & Beverages",
+      "product_form": "Mugwort seasoning",
+      "hs6_candidates": [
+        "2103.90"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [
+        "2103"
+      ],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "R / S",
+      "verification_note": "Record full formulation and food use. The guide gives an HS heading reference without a complete China declaration code.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "H6",
+      "category_id": "H",
+      "category": "Food, Tea & Beverages",
+      "product_form": "Mugwort wine / liquor",
+      "hs6_candidates": [
+        "2208.90"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [
+        "2205",
+        "2206"
+      ],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B",
+      "china_guide_quarantine_hint": "R / S",
+      "verification_note": "Describe alcohol content, ingredients, and how the beverage is made. Verify destination excise and licensing separately.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "I1",
+      "category_id": "I",
+      "category": "Pharmaceutical & Medical Scope",
+      "product_form": "Medicated moxa stick as pharmaceutical",
+      "hs6_candidates": [
+        "3004.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3004905990"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "Q",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Review the actual formulation, dosage or retail presentation and applicable drug authorization separately from classification.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "I2",
+      "category_id": "I",
+      "category": "Pharmaceutical & Medical Scope",
+      "product_form": "Domestic Class II medical device status",
+      "hs6_candidates": [],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [
+        "9018",
+        "9019",
+        "1404",
+        "3004"
+      ],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "A domestic device registration alone does not identify the tariff code. Assess the product's physical form and actual function.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "I3",
+      "category_id": "I",
+      "category": "Pharmaceutical & Medical Scope",
+      "product_form": "Moxa medicinal pack / core",
+      "hs6_candidates": [
+        "3005.90",
+        "1211.90",
+        "1404.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3005909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B / Q (or None depending on heading)",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "Distinguish a botanical refill from a finished or medicated dressing. Verify components and use before choosing a heading.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "D6",
+      "category_id": "D",
+      "category": "Personal Care & Cosmetics",
+      "product_form": "Sheet mask / eye patch / foot mask",
+      "hs6_candidates": [
+        "3304.99",
+        "3005.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3005909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3304.99"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "N (or None depending on heading)",
+      "verification_note": "Separate a cosmetic sheet or mask from a patch presented as a medical dressing.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "D7",
+      "category_id": "D",
+      "category": "Personal Care & Cosmetics",
+      "product_form": "Mugwort wash / intimate wash / antibacterial liquid",
+      "hs6_candidates": [
+        "3307.90",
+        "3808.94"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3307.90",
+        "3808.94"
+      ],
+      "china_guide_supervision_hint": "No flag shown; check raw botanical or regulated goods",
+      "china_guide_quarantine_hint": "N (or None depending on heading)",
+      "verification_note": "Document the formulation, site of use, and any disinfectant or antibacterial claim. Check the applicable destination regime.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E5",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Non-self-heating herbal patch",
+      "hs6_candidates": [
+        "3824.99",
+        "3005.90",
+        "3304.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3005909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3824.99",
+        "3304.99"
+      ],
+      "china_guide_supervision_hint": "No flag shown; check raw botanical or regulated goods",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "Confirm that the patch does not generate heat. Check ingredients, backing, retail presentation, purpose and label claims.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E6",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Mugwort foot patch (non-heating)",
+      "hs6_candidates": [
+        "3824.99",
+        "3307.90"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3824.99",
+        "3307.90"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "Check composition, whether heat is generated, and whether the product is a foot preparation or another article.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E7",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Bath salt / bath bomb / foot soak tablet / foot soak liquid",
+      "hs6_candidates": [
+        "3307.30",
+        "3401.30",
+        "2501.00"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3307.30",
+        "3401.30",
+        "2501.00"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "N (or None depending on heading)",
+      "verification_note": "Separate pure salts, skin-washing preparations and formulated bath products by ingredients and intended use.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E8",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Sanfu medicated acupoint patch",
+      "hs6_candidates": [
+        "3824.99",
+        "3005.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3824999999",
+        "3005909000"
+      ],
+      "hs4_heading_references": [
+        "3004"
+      ],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "Depends on final 10-digit HS",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Capture the genuine composition and retail presentation. Confirm whether the product meets the applicable drug or dressing criteria.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E9",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Self-heating insole / shoe deodorant patch",
+      "hs6_candidates": [
+        "3824.99",
+        "3307.90",
+        "6406.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3824999999"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3307.49",
+        "3307.90",
+        "6406.90"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Distinguish a disposable chemical warming insert from a footwear part or bath preparation. Verify actual transport conditions.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "E10",
+      "category_id": "E",
+      "category": "Warming Patches & Foot Soaks",
+      "product_form": "Mugwort navel pellet (pill form)",
+      "hs6_candidates": [
+        "3005.90",
+        "1211.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3005909000",
+        "1211903999"
+      ],
+      "hs4_heading_references": [
+        "3004"
+      ],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "A / B / Q",
+      "china_guide_quarantine_hint": "P / Q",
+      "verification_note": "Document ingredients, unit form and intended use. Check whether the item is presented as a drug, dressing or plant material.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F6",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Composite-material moxa device (box / stand / bian-stone)",
+      "hs6_candidates": [
+        "4420.90",
+        "7326.90",
+        "6802.99",
+        "9019.10"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "4420.90",
+        "7326.90",
+        "6802.99",
+        "9019.10"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Document the material mix and function. Determine whether a rule for composite goods applies with the broker or customs authority.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F7",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Bamboo or wooden moxa box / stand / stick extender / cap",
+      "hs6_candidates": [
+        "4420.90",
+        "4421.99",
+        "4421.91",
+        "7326.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "4420909090",
+        "4421999090",
+        "7326909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Separate a storage box from a stand or extender. Review the actual wood or bamboo and any solid-wood transport packaging.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F8",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Copper / ceramic / bian-stone moxa jar",
+      "hs6_candidates": [
+        "7419.99",
+        "6914.10",
+        "6914.90",
+        "6815.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "7419999000",
+        "6815999000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "69141000",
+        "69149000"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Verify composition and function of the vessel. Ceramic, copper and stone variants need separate assessment.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "F9",
+      "category_id": "F",
+      "category": "Moxibustion Devices & Hardware",
+      "product_form": "Single-use mini moxa jar / magnetic moxa cylinder",
+      "hs6_candidates": [
+        "3005.90",
+        "3926.90",
+        "4421.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3005909000",
+        "3926909090",
+        "4421999090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "P / Q (or None depending on heading)",
+      "verification_note": "List housing and refill contents. Ask whether the imported article or set should be assessed together or by component.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G4",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Moxa-filled mattress / quilt",
+      "hs6_candidates": [
+        "9404.90",
+        "6307.90"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "9404.90",
+        "6307.90"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Identify mattress, pad or other article construction and filling. Verify plant-fill control where applicable.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G5",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Electrically heated moxa wearable",
+      "hs6_candidates": [
+        "8516.79",
+        "6307.90",
+        "9019.10"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "8516.79",
+        "6307.90",
+        "9019.10"
+      ],
+      "china_guide_supervision_hint": "No flag shown; check raw botanical or regulated goods",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Document the electrical heater, textile construction and declared function. Review electrical safety separately.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G6",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Moxa-filled belly band / shoulder & neck wrap",
+      "hs6_candidates": [
+        "6307.90"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [
+        "6211",
+        "6114"
+      ],
+      "shorter_references_from_guide_declaration_column": [
+        "6307.90"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Identify the garment or made-up textile form, closure, materials and botanical filling.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G7",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Mugwort incense stick / coil",
+      "hs6_candidates": [
+        "3307.41",
+        "3808.91"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3307.41",
+        "3808.91"
+      ],
+      "china_guide_supervision_hint": "S (or None depending on heading)",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Verify whether the product is marketed as incense or for mosquito control before considering the relevant heading.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G8",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Buckwheat or herb-filled pillow / neck pillow / cushion",
+      "hs6_candidates": [
+        "9404.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "9404909000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Confirm the plant species or hull fill, treatment and the destination's biosecurity requirements for the exact article.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G9",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Weighted sleep mask / weighted sleep cap / posture strap",
+      "hs6_candidates": [
+        "6307.90",
+        "9021.10"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "6307900090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "9021.10"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Separate weighted textile products from goods that actually meet the criteria for orthopedic appliances.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G10",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Embroidered sachet / hanging sachet",
+      "hs6_candidates": [
+        "3307.49",
+        "6307.90"
+      ],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "3307.49",
+        "6307.90"
+      ],
+      "china_guide_supervision_hint": "No flag shown; check raw botanical or regulated goods",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Describe the textile casing, botanical contents, fragrance function and retail presentation.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "G11",
+      "category_id": "G",
+      "category": "Home Textiles & Incense",
+      "product_form": "Incense burner / incense holder",
+      "hs6_candidates": [
+        "6914.10",
+        "6914.90",
+        "7419.99",
+        "4421.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "7419999000",
+        "4421999090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [
+        "69141000",
+        "69149000"
+      ],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Check construction and primary material. Ceramic references may stop at eight digits.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "J1",
+      "category_id": "J",
+      "category": "Gift Sets & Retail Assortments",
+      "product_form": "Retail set / gift box (same chapter)",
+      "hs6_candidates": [],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "Depends on final 10-digit HS",
+      "china_guide_quarantine_hint": "Depends on final 10-digit HS",
+      "verification_note": "Check whether the actual pack qualifies as a retail set and whether an essential character can be determined under the applicable rules.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "J2",
+      "category_id": "J",
+      "category": "Gift Sets & Retail Assortments",
+      "product_form": "Cross-chapter gift set",
+      "hs6_candidates": [],
+      "china_declaration_10_digit_candidates": [],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "Check applicable flags for the actual set or each declared item",
+      "china_guide_quarantine_hint": "Check applicable flags for the actual set or each declared item",
+      "verification_note": "List each item and its value. Cross-chapter contents alone do not establish a requirement to declare each item separately. Ask whether the retail-set rules apply.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "K1",
+      "category_id": "K",
+      "category": "Massage & Meridian Tools",
+      "product_form": "Mugwort massage hammer / meridian tapping hammer",
+      "hs6_candidates": [
+        "9019.10",
+        "4421.99",
+        "6307.90"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "9019101000",
+        "4421999090",
+        "6307900090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; check raw botanical or regulated goods",
+      "verification_note": "Document function, handle and head materials and plant filling. Check destination biosecurity if raw botanical material is enclosed.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "K2",
+      "category_id": "K",
+      "category": "Massage & Meridian Tools",
+      "product_form": "Gua sha board (brass / resin / horn / bian stone)",
+      "hs6_candidates": [
+        "7419.99",
+        "3926.90",
+        "9601.90",
+        "6815.99"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "7419999000",
+        "3926909090",
+        "9601900090",
+        "6815999000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "E (or None depending on heading)",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Distinguish metal, resin, horn and stone articles. Verify species and any wildlife-trade controls for animal material.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "K3",
+      "category_id": "K",
+      "category": "Massage & Meridian Tools",
+      "product_form": "Meridian brush / scalp massager",
+      "hs6_candidates": [
+        "3926.90",
+        "4421.99",
+        "7419.99",
+        "9615.19"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "3926909090",
+        "4421999090",
+        "7419999000",
+        "9615190090"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Identify the form and function, then document the material of the body and working parts.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "K4",
+      "category_id": "K",
+      "category": "Massage & Meridian Tools",
+      "product_form": "Wooden / horn / sandalwood comb",
+      "hs6_candidates": [
+        "9615.19",
+        "9615.11"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "9615190090",
+        "9615110000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "E (or None depending on heading)",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Confirm material and species. Verify applicable wildlife or protected-timber controls before shipment.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    },
+    {
+      "form_id": "K5",
+      "category_id": "K",
+      "category": "Massage & Meridian Tools",
+      "product_form": "Massage roller / acupressure stick / brass-bead massager",
+      "hs6_candidates": [
+        "4421.99",
+        "3926.90",
+        "7419.99",
+        "9019.10"
+      ],
+      "china_declaration_10_digit_candidates": [
+        "4421999090",
+        "3926909090",
+        "7419999000",
+        "9019101000"
+      ],
+      "hs4_heading_references": [],
+      "shorter_references_from_guide_declaration_column": [],
+      "china_guide_supervision_hint": "No flag shown; verify scope",
+      "china_guide_quarantine_hint": "No flag shown; verify scope",
+      "verification_note": "Document material, physical construction and function. Review manual and powered products separately.",
+      "classification_status": "candidate_only",
+      "source_url": "https://moxasourcing.com/moxa-export-guide/",
+      "unpaired_material_dependent_china_10_digit_source_references": []
+    }
+  ]
+}
